@@ -22,7 +22,7 @@ const check = (tour) => {//check if input exist in the Json. Saves it in session
 		for(let i = 0; i < tour.length; i++){
 			if(tour[i].Tname == tittle_input){
 				sessionStorage.setItem("name", tittle_input)
-				location.href = "/riddle.html"
+				location.href = "riddle.html"
 				valid_t = true
 				break
 				}
