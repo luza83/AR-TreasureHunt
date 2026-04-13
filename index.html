@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Home</title>
+	<script src = "./js/index.js"></script>
+	<link rel="stylesheet" href="static/style.css">
+	<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+</head>
+<body >
+	<section id = "txt" class="w3-container w3-center" >
+			<h3>Velkommen til monsterjakt</h3>
+			<hr/>
+    	<p>
+				Hei! Denne stikk ut turen ble rammet av et søppelmonster &#128533;!. 
+				<br>Han har lagt fra seg søppel i naturen, men du kan stoppe han!
+				<br>Løs gåtene for å vite hvor han gikk  &#129300;. Trykk på "Finn" i det området du tror er svaret på gåten &#128270;.
+				<br>Plukk opp sporet han la igjen for å komme til neste ledetråd.  
+				<br> Klarer du å finne han?.
+				<br>Skriv inn turnavnet for å starte. 
+			</p>
+	</section>
+	<section id = userInput class="w3-container w3-center">
+			<input id="turName" placeholder="Skriv inn turnavn" required class="w3-input" type="text">
+		 	<button id = "btn" class = "w3-mobile" type = "submit"  onclick="turName()">Start</button>
+	</section>
+
+	<script>
+		window.matchMedia("(orientation:portrait)").addEventListener("change", e =>{
+			const portrait = e.matches
+			if(!portrait){
+				alert("Venligst hold mobilen din vertikalt")
+			}
+		}) // source  https://www.youtube.com/watch?v=uXKCDwPwUZg&ab_channel=dcode
+	</script>
+</body>
+</html>
+

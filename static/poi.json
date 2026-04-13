@@ -1,0 +1,62 @@
+{
+  "tours": [
+          {
+              "Tname": "Testing",
+              "code": "1",
+              "poi": [
+                  {
+                    "Pname": "1st position",
+                    "coordinates": {"lat": 62.73652750107252, "lon": 7.1082315780222425},
+                    "riddle": "find first"
+                  },
+                  {
+                    "Pname": "2nd position",
+                    "coordinates": { "lat": 62.73652750107252, "lon": 7.1082315780222425},
+                    "riddle": "find second"
+                  },
+                  {
+                    "Pname": "3rd position",
+                    "coordinates": {"lat": 62.73652750107252, "lon": 7.1082315780222425},
+                    "riddle": "find third"
+                  }
+              ]
+          },
+          {
+              "Tname": "Retiro",
+              "code": "2",
+              "poi": [
+                  {
+                    "Pname": "Seilerhytte",
+                    "coordinates": {"lat": 62.740974966705195, "lon": 7.222751174122097},
+                    "riddle": "Ser du seilerhytta? ta en titt da!"
+                  },
+                  {
+                    "Pname": "Runde stein ved badeplassen",
+                    "coordinates": {"lat": 62.73919114659555, "lon": 7.216420071199537},
+                    "riddle": "Beveg dine bein og finn den mest spesielle stein."
+                  },
+                  {
+                    "Pname": "Treningsapparatene.",
+                    "coordinates": {"lat":62.7386898884883, "lon": 7.215487752109768},
+                    "riddle": "Her får man bedre forbrenning med å satse for trening."
+                  },
+                  {
+                    "Pname": "Skogen.",
+                    "coordinates": {"lat": 62.740884058369566, "lon": 7.212196765467526},
+                    "riddle": "Hva er tre, plus tre, plus tre, plus tre, plus tre, plus flere tre."
+                  },
+                  {
+                    "Pname": "Kunstgressbane.",
+                    "coordinates": {"lat": 62.74194300026787, "lon": 7.220769105479123},
+                    "riddle": "Det finnes mange typer kunst, men denne kunst_ _ _ _ _ ser grønt ut."
+                  },
+                  {
+                    "Pname": "Undergang.",
+                    "coordinates": {"lat": 62.741001993453686,"lon": 7.221439657732844},
+                    "riddle": "Turen og moroen er snart over. Men det er ikke verdensUNDERGANG. Når du ser monsteret må du fange det med en gang! "
+                  }
+              ]
+          }
+      ]
+}
+
